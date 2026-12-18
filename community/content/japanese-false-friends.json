@@ -478,5 +478,11 @@
   "termB": "PET bottle",
   "explanation": "Common term for plastic drink bottle. (Set 5)",
   "example": "ペットボトルは分別して捨てる。"
-}
+},
+  {
+    "termA": "シール (shiiru)",
+    "termB": "seal (animal)",
+    "explanation": "シール usually means sticker/label. (Set 1)",
+    "example": "ノートにシールを貼った。"
+  }
 ]
